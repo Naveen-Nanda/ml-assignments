@@ -1,0 +1,32 @@
+# ML Model Explorer — dependencies
+#
+#   python -m venv .venv
+#   source .venv/bin/activate        # Windows: .venv\Scripts\activate
+#   pip install -r requirements.txt
+#   streamlit run app.py
+#
+# Versions are pinned to what the app was built and tested against, so a fresh
+# VM reproduces the same numbers. Python 3.10+ (built on 3.13).
+
+# --- UI ---
+streamlit==1.61.1
+
+# --- data handling ---
+pandas==2.3.3
+numpy==2.3.5
+
+# --- models ---
+scikit-learn==1.7.2
+xgboost==1.7.6
+
+# --- plotting ---
+matplotlib==3.10.6
+
+# --- caching trained results to disk ---
+joblib==1.5.2
+
+# --- notebooks only (CreditScore.ipynb / CarPrice.ipynb) ---
+# The app itself does not import these. Uncomment to run the notebooks too.
+# jupyter==1.1.1
+# seaborn==0.13.2
+# statsmodels==0.14.5
